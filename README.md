@@ -12,7 +12,7 @@ This project provides an **Apache Airflow** pipeline for extracting, transformin
 ## Features
 
 - **Automated ETL:** Fetches pollen data from [epin.lgl.bayern.de](https://epin.lgl.bayern.de/api/measurements), transforms it, and loads it into a PostgreSQL database.
-- **Containerized:** Uses Docker Compose for Airflow, PostgreSQL, and Redis.
+- **Containerized:** Uses Docker Compose for Airflow and PostgreSQL
 - **Custom Connections:** Startup script automatically configures Airflow connections for the database and API.
 - **Extensible:** Modular codebase in [`src`](src) for easy extension and maintenance.
 
@@ -107,6 +107,17 @@ docker compose up -d
 - Go to the Airflow UI and enable/run the **ETL Pollen Data** DAG.
 
 ---
+
+## Local Development
+
+Create virtual environment and install requirements.
+
+```sh
+python -m venv .venv
+
+#activate local environment
+pip install -r reuqirements.txt
+```
 
 ## Docker Compose Customizations
 
